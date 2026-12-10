@@ -1,0 +1,43 @@
+# Klepa AI (klepa.gpt-chat.by)
+
+> ИИ-агент для программирования: плагин для VS Code и Klepa CLI для терминала. Модели Claude, GPT, Gemini, Qwen и другие, без VPN в Беларуси и России, оплата в BYN.
+
+- Агент разбирается в проекте, правит код, запускает команды и тесты. Плагин ставится из Visual Studio Marketplace, Klepa CLI — на Linux, macOS и Windows одной командой.
+- Есть бесплатные модели klepa/free с суточным лимитом, платные модели оплачиваются по факту запросов; актуальные цены — на странице https://klepa.gpt-chat.by/pricing/.
+- Баланс пополняется в BYN картами МИР, БЕЛКАРТ, Visa и Mastercard банков РБ. Вход через Telegram или Google, аккаунт и баланс общие с https://gpt-chat.by/.
+- Claude Code, Cursor и GitHub Copilot из Беларуси оплатить и подключить трудно; страницы сравнения ниже объясняют, что работает и чем заменить.
+
+## Главное
+
+- [Klepa AI — AI-агент для VS Code и терминала без VPN, аналог Cursor](https://klepa.gpt-chat.by/): Klepa AI — нейросеть-агент в VS Code и в терминале (Klepa CLI): разбирается в проекте, правит код и запускает тесты. Без VPN в РБ и РФ, оплата МИР и БЕЛКАРТ, бесплатные модели.
+- [Цены Klepa AI: модели Claude, GPT, Gemini в VS Code без подписки](https://klepa.gpt-chat.by/pricing/): Цены Klepa AI за 1 млн токенов в BYN и USD, бесплатная модель klepa/free, калькулятор стоимости. Пополнение от 5 BYN картами МИР, БЕЛКАРТ, Visa и Mastercard банков РБ.
+- [Возможности Klepa AI: режимы, worktree, MCP и откат изменений в VS Code](https://klepa.gpt-chat.by/features/): Что умеет AI-агент Klepa в VS Code: режимы Code, Plan, Ask и Debug, параллельные задачи в git worktree, снимки с откатом, MCP-серверы, индексация кода и генерация коммитов.
+- [Klepa AI: быстрый старт в VS Code за 6 шагов](https://klepa.gpt-chat.by/quickstart/): Запустите Клёпу в VS Code и исправьте падающий тест на бесплатной модели. Скачайте проект корзины, проверьте правку агента и повторите тест.
+- [Установить Klepa AI в VS Code и терминал — пошагово, без VPN](https://klepa.gpt-chat.by/installing/): Как установить плагин Klepa AI в VS Code: через Marketplace, прямо в редакторе или из терминала, и Klepa CLI для Linux, macOS и Windows одной командой. Работает в России и Беларуси без VPN.
+- [Klepa CLI — AI-агент в терминале без VPN: Linux, macOS, Windows](https://klepa.gpt-chat.by/klepa-cli/): Klepa CLI — AI-агент Клёпа в терминале: читает проект, правит код и запускает команды. Установка на Linux, macOS и Windows одной командой, вход через браузер, без VPN.
+- [MCP-серверы, режимы и навыки для AI-агента — Klepa Marketplace](https://klepa.gpt-chat.by/marketplace/): Маркетплейс Klepa AI: готовые MCP-серверы, специализированные режимы (Frontend, Backend, Reviewer) и навыки. Расширьте AI-агента в VS Code под свой стек разработки.
+- [Поддержка Klepa AI — Telegram @klepa_ai](https://klepa.gpt-chat.by/support/): Помощь по Klepa AI: установка, вход, оплата и ошибки агента. Пишите в Telegram @klepa_ai — тот же канал, что кнопка «Отзывы и поддержка» в плагине для VS Code.
+- [О сервисе Klepa AI — поставщик, реквизиты, УНП](https://klepa.gpt-chat.by/about/): Klepa AI делает самозанятый Железовский Александр Олегович, УНП CA5918380, зарегистрированный в Беларуси. Реквизиты, контакты, оферта и политика конфиденциальности.
+
+## Беларусь и сравнения
+
+- [Cursor в Беларуси: работает ли, как оплатить и чем заменить](https://klepa.gpt-chat.by/vs-cursor/): Cursor в Беларуси: официального запрета нет, но и гарантий тоже. Подписка X, оплата картой в долларах. Замена — Клёпа в VS Code с оплатой в BYN без VPN.
+- [GitHub Copilot в Беларуси: почему не работает и чем заменить](https://klepa.gpt-chat.by/vs-copilot/): Copilot не работает в Беларуси: GitHub называет её среди стран, куда Copilot нельзя продавать. Замена — Клёпа в VS Code с оплатой в BYN без VPN.
+- [Claude Code в Беларуси: работает ли и какой аналог без VPN](https://klepa.gpt-chat.by/vs-claude-code/): Официально нет: Anthropic не обслуживает Беларусь. Аналог — Klepa AI: модели Claude в VS Code и терминале, оплата в BYN картой БЕЛКАРТ, без VPN и подписки.
+- [Работает ли Claude (Клод) в Беларуси: верификация и бан](https://klepa.gpt-chat.by/claude-ban/): Claude в Беларуси официально не работает: страны нет в списке, верификация берёт номера только оттуда. Риск бана, чат Claude в BYN и Клёпа для кода.
+- [Как оплатить Claude Code из Беларуси: 3 способа и оплата в BYN](https://klepa.gpt-chat.by/claude-code-oplata/): Белорусской картой Anthropic не оплатить. 3 рабочих способа с ценой и риском — или модели Claude в BYN картой МИР и БЕЛКАРТ, без VPN и подписки.
+- [Claude Code бесплатный или платный? Что работает в Беларуси](https://klepa.gpt-chat.by/claude-code-besplatno/): Claude Code платный: в плане Free его нет, он входит в Pro от 17 $ в месяц и выше. Что скрывается за «бесплатным доступом», какие есть открытые агенты и как начать без оплаты.
+- [Как установить Claude Code в Беларуси — пошагово](https://klepa.gpt-chat.by/claude-code-ustanovka/): Команды установки Claude Code для Windows, macOS и Linux, требования и вход. Почему из Беларуси и России программа ставится, а вход и оплата не проходят, и чем заменить.
+- [Codex в Беларуси: работает ли, как оплатить и чем заменить](https://klepa.gpt-chat.by/codex/): Официально нет: Беларуси нет в списке стран OpenAI, а доступ оттуда грозит блокировкой. Что с оплатой Codex, Codex CLI и API-ключом и как работать с моделями GPT в BYN без VPN.
+- [Аналоги Claude Code и Codex для программирования в Беларуси](https://klepa.gpt-chat.by/analogi/): Сравните ИИ-агенты для VS Code и терминала. Что работает из Беларуси без VPN, где есть бесплатный старт и что можно оплатить БЕЛКАРТ или МИР.
+
+## Как работать с агентом
+
+- [Вайб-кодинг на практике: режимы AI-агента Klepa в VS Code](https://klepa.gpt-chat.by/best-practices/): Как эффективно работать с AI-агентом Klepa в VS Code: когда выбирать Ask для вопросов по проекту, Plan для планирования, Code для реализации и Debug для тестов и багов.
+- [Вайбкодинг: что это такое простыми словами и как начать](https://klepa.gpt-chat.by/vibe-coding/): Вайбкодинг (vibe coding) — когда код пишет ИИ-агент по вашему описанию. Как это устроено, где подход работает и как попробовать бесплатно без VPN.
+- [Исправить тест корзины с Клёпой в терминале](https://klepa.gpt-chat.by/klepa-cli-primer/): Посмотрите запись проверки, установите Клёпу и повторите задачу со скидкой в своём терминале.
+- [Генерация изображений в Klepa AI — нейросеть рисует в VS Code](https://klepa.gpt-chat.by/image-generation/): Klepa AI генерирует картинки прямо в VS Code: Gemini Image, Qwen Image, Seedream. Сохранение в проект, учёт контекста, без VPN, оплата в BYN.
+
+## Связанные сервисы
+
+- [GPT Chat Беларусь](https://gpt-chat.by/): чат с GPT, Claude, Gemini, DeepSeek и Qwen в браузере, на Android и в Telegram; оглавление — https://gpt-chat.by/llms.txt
